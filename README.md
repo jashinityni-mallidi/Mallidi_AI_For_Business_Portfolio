@@ -5,7 +5,7 @@ Jashini Tyni Mallidi<br>
 Reflection section<br>
 
 Question) What you learned across all modules <br>
-Answer)
+Answer) I gained up a lot of new insight about machine learning and artificial intelligence during this training. These modules gave me a better understanding of how data may be utilized to solve complicated problems and create predictions, even though at first I was more familiar with traditional data analysis. I was able to comprehend the function of each method and how it might be applied in various contexts by working on Classification, SVM, Decision Trees, Dimensionality Reduction, ANN, and NLP. One of the most significant lessons I discovered is that selecting the appropriate algorithm is equally as crucial as getting the data ready. I was able to grasp the topics much better be doing these projects than by just reading about them
 
 Question)Skills that I developed <br>
 Answer)
