@@ -26,4 +26,4 @@ Answer) Throughout this course, I user Generative AI as helping tool, particular
  -Project 7 Chapter 16: Natural Language Processing<br>
 
 # Link to the Project Notebooks:<br>
-[https://drive.google.com/drive/folders/1YIoT-rc1TdeieGhU9kkfDVwRaE1y5ldO?usp=drive_link](url)
+[Link to Project on Google](https://drive.google.com/drive/folders/1YIoT-rc1TdeieGhU9kkfDVwRaE1y5ldO?usp=sharing )
