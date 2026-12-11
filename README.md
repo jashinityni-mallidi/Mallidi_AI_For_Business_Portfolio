@@ -8,7 +8,7 @@ Question) What you learned across all modules <br>
 Answer) I gained up a lot of new insight about machine learning and artificial intelligence during this training. These modules gave me a better understanding of how data may be utilized to solve complicated problems and create predictions, even though at first I was more familiar with traditional data analysis. I was able to comprehend the function of each method and how it might be applied in various contexts by working on Classification, SVM, Decision Trees, Dimensionality Reduction, ANN, and NLP. One of the most significant lessons I discovered is that selecting the appropriate algorithm is equally as crucial as getting the data ready. I was able to grasp the topics much better be doing these projects than by just reading about them
 
 Question)Skills that I developed <br>
-Answer)
+Answer) In addition to improving my Python programming abilities, this course gave me hands-on experience with data preprocessing, data visualization, model training, and performance evaluation. I grew more at ease using various Python modules and managing various kinds of datasets. There were times when I encountered coding faults or failed to get the desired results, which motivated me to take extra time to recognize and fix my mistakes. My debugging and problem solving abilities improved as a result. Instead of only running the code and getting an output, I also learned how to comprehend model findings and explain what they mean.
 
 Question)How these projects prepare you for real-world ML tasks <br>
 Answer)
